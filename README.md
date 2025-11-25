@@ -3,6 +3,18 @@
 ## Descripción del proyecto
 Cinematrix+ es una **plataforma de streaming** enfocada en cine independiente y clásicos restorados, con una interfaz limpia y recomendaciones por taste-profile.  
 Ofrece listas, fichas técnicas, trailers y una sección de *originales* del proyecto.
+Logo:
+<p>
+<img src="images/cinematrix+.jpg" alt="Boceto interfaz" width="300">
+</p>
+
+## Ejemplos de webs de streaming
+
+- [Netflix](https://www.netflix.com/)  
+- [Disney+](https://www.disneyplus.com/)  
+- [HBO Max](https://www.hbomax.com/)  
+- [Amazon Prime Video](https://www.primevideo.com/)  
+- [Filmin](https://www.filmin.es/)
 
 ## Público objetivo
 Usuarios *cinéfilos* de 16-45 años interesados en cine independiente, estudiantes de cine y pequeñas productoras.
